@@ -14,14 +14,14 @@ define('SITE_NAME', 'Cognitive Blueprint™');
 define('DB_HOST',    'localhost');
 define('DB_NAME',    'u_cb');     // e.g. u123456789_cb
 define('DB_USER',    'u_cb');     // e.g. u123456789_cb
-define('DB_PASS',    'Cb!2026_Sec991');
+define('DB_PASS',    'Cb!');
 define('DB_CHARSET', 'utf8mb4');
 
 // ── Stripe ────────────────────────────────────────────────────
 // Phase 1: use sk_test_ / pk_test_ keys (test mode)
 // Phase 2: swap to sk_live_ / pk_live_ when ready to go live
-define('STRIPE_SECRET_KEY',      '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');
-define('STRIPE_PUBLISHABLE_KEY', 'pk_live_51TLPJZCObrGHmLqdRvtj7L0zaGMxO3DJkAyAsrHj1l1aBqPrVzmOmqEWQWpXhxVpqbDeQJOKu2e99NZqwcgKbJz700v3zoC8QB');
+define('STRIPE_SECRET_KEY',      'sk_live_51TLPJZCObrGHmLqdQK0N1jQxxdLpiKsJgQplkAzsOXadc6c6eNCDPkdFeeuU7v00Owv91Lb8');
+define('STRIPE_PUBLISHABLE_KEY', 'pk_live_51TLPJZCObrGHmLqdRvtj7L0zaGMxO3DJkAyAsrHj1l1aBqPrVzmOmqEWQWpXhxVpqbDeQJOKu2e');
 // From Stripe Dashboard → Developers → Webhooks → your endpoint → Signing secret
 define('STRIPE_WEBHOOK_SECRET',  'CHANGE_ME_whsec_');
 // From Stripe Dashboard → Products → your product → Price ID
