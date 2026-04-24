@@ -1,0 +1,14 @@
+{
+  "name": "cognitive-blueprint/platform",
+  "description": "Cognitive Blueprint Assessment Platform",
+  "require": {
+    "php": ">=8.0",
+    "stripe/stripe-php": "^13.0",
+    "phpmailer/phpmailer": "^6.8"
+  },
+  "autoload": {
+    "psr-4": {
+      "CB\\": "src/"
+    }
+  }
+}
